@@ -1,0 +1,14 @@
+# Secrets : ne jamais committer (utiliser .env.example)
+.env
+
+# Environnements et caches Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
