@@ -1,5 +1,15 @@
 # Banques Maroc — Streamlit + Neo4j (Admin / Heatmap / Dashboard)
 
+## Aperçu
+
+![Heatmap des agences](docs/captures/02-heatmap.jpg)
+
+| Dashboard | Admin |
+|---|---|
+| ![Dashboard](docs/captures/03-dashboard.jpg) | ![Admin](docs/captures/04-admin.jpg) |
+
+1 201 agences et 8 743 avis (`data/final.csv`), modélisés en graphe Neo4j : `(Agency)-[:LOCATED_IN]->(City)`.
+
 ## 0) Contenu
 - Backend Flask: `backend/api.py`
 - Front Streamlit: `streamlit_app/app.py` + `streamlit_app/pages/*`
